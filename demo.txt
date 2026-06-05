@@ -1,0 +1,1 @@
+"Version Control is the practise of managing the code"
